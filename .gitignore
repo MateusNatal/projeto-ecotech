@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.superpowers/
+.claude/
+# materiais de referência originais (o PDF tem foto de aluno e da escola)
+*.pdf
+/*_n.jpg

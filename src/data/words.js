@@ -1,0 +1,14 @@
+export const WORDS = [
+  'RECICLAGEM',
+  'SUSTENTABILIDADE',
+  'ELETRÔNICO',
+  'NATUREZA',
+  'PLÁSTICO',
+  'BATERIA',
+  'COLETA',
+  'REUTILIZAR',
+  'VIDRO',
+  'PILHA',
+  'PLANETA',
+  'DOAR',
+]
