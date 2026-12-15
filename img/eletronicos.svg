@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#159C83"/>
+  <circle cx="150" cy="150" r="128" fill="#087A50"/>
+  <!-- notebook -->
+  <g transform="translate(150 118)">
+    <rect x="-78" y="-52" width="156" height="98" rx="8" fill="#2c3b33" stroke="#073D2D" stroke-width="6"/>
+    <rect x="-66" y="-41" width="132" height="76" rx="4" fill="#B6F22A"/>
+    <path d="M-96 46 H96 L86 62 H-86 Z" fill="#2c3b33" stroke="#073D2D" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M-30 -12 l14 14 l32 -32" stroke="#073D2D" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- celular -->
+  <g transform="translate(74 214) rotate(-10)">
+    <rect x="-24" y="-42" width="48" height="84" rx="9" fill="#2c3b33" stroke="#073D2D" stroke-width="5"/>
+    <rect x="-17" y="-32" width="34" height="62" rx="4" fill="#a8dca0"/>
+  </g>
+  <!-- pilha -->
+  <g transform="translate(150 228)">
+    <rect x="-18" y="-36" width="36" height="72" rx="7" fill="#F5F3D9" stroke="#073D2D" stroke-width="5"/>
+    <rect x="-8" y="-46" width="16" height="10" rx="2" fill="#073D2D"/>
+    <rect x="-18" y="-36" width="36" height="28" rx="7" fill="#e8692c" stroke="#073D2D" stroke-width="5"/>
+    <path d="M-7 14 h14 M0 7 v14" stroke="#073D2D" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- fone -->
+  <g transform="translate(228 214)" fill="none" stroke="#073D2D" stroke-width="5">
+    <path d="M-30 10 V-4 a30 30 0 0 1 60 0 V10" stroke="#2c3b33" stroke-width="9"/>
+    <rect x="-38" y="2" width="18" height="30" rx="7" fill="#F5F3D9"/>
+    <rect x="20" y="2" width="18" height="30" rx="7" fill="#F5F3D9"/>
+  </g>
+</svg>
