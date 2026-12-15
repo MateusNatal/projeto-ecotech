@@ -5,10 +5,11 @@ import { useFinish } from '../state/useFinish.js'
 
 const N = 3
 const IMAGES = [
-  { id: 'mascote', label: 'Mascote EcoTech', src: './img/mascote.jpg' },
+  { id: 'mascote', label: 'Mascote EcoTech', src: './img/mascote.svg' },
   { id: 'reciclagem', label: 'Símbolo da reciclagem', src: './img/reciclagem.svg' },
   { id: 'planeta', label: 'Planeta Terra', src: './img/planeta.svg' },
-  { id: 'lixeira', label: 'Lixeira de eletrônicos', src: './img/mascote-lixeira.jpg' },
+  { id: 'lixeiras', label: 'Coleta seletiva', src: './img/lixeiras.svg' },
+  { id: 'eletronicos', label: 'Aparelhos eletrônicos', src: './img/eletronicos.svg' },
 ]
 
 function Tile({ src, piece }) {

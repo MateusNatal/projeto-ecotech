@@ -52,7 +52,7 @@ export default function Profile({ progress, setProfile, reset }) {
         })}
       </div>
 
-      <h2 className="section-title">Atividades ({done}/5)</h2>
+      <h2 className="section-title">Atividades ({done}/{GAME_IDS.length})</h2>
       <ul className="activity-list">
         {GAMES.map((g) => (
           <li key={g.id}>

@@ -36,7 +36,7 @@ export default function Learn() {
         })}
       </div>
       <div className="tip-card">
-        <img src="./img/mascote-fala.jpg" alt="" />
+        <Mascot size={64} />
         <p><strong>Lembre-se:</strong> nunca abra ou desmonte aparelhos. Peça ajuda a um adulto para levá-los a um ponto de coleta.</p>
       </div>
     </div>

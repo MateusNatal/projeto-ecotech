@@ -1,9 +1,9 @@
 import Logo from './Logo.jsx'
 
-export default function TopBar({ points }) {
+export default function TopBar({ points, showLogo = true }) {
   return (
     <header className="top-bar">
-      <Logo size={22} />
+      {showLogo ? <Logo height={30} /> : <span />}
       <div className="points-pill" aria-label={`${points} pontos`}>⭐ {points}</div>
     </header>
   )

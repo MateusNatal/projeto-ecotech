@@ -18,11 +18,16 @@ npm run build    # gera a versão final em dist/
 ## Estrutura
 
 - `src/screens/`: telas (Início, Jogar, Aprender, Ranking, Perfil, Cadastro)
-- `src/games/`: os 5 minigames
+- `src/games/`: os 8 minigames (descarte correto, quiz, caça-palavras, quebra-cabeça, separação, memória, mito ou verdade e caminho da reciclagem)
 - `src/components/`: peças reutilizáveis (navegação, mascote, moldura dos jogos)
 - `src/data/`: **conteúdo** (perguntas, itens, curiosidades, ranking fictício, medalhas). Para adicionar perguntas ou itens, edite estes arquivos.
 - `src/logic/`: regras puras (pontuação, medalhas, geração do caça-palavras), com testes
-- `public/img/`: ilustrações do EcoTech
+- `public/img/`: logomarca, ícone e ilustrações em SVG (mascote, lixeiras, eletrônicos, planeta e reciclagem)
+
+## Identidade visual
+
+- Fonte: Baloo 2.
+- Cores: verde principal `#087A50`, verde-limão `#B6F22A`, creme `#F5F3D9`, verde escuro `#073D2D` e verde secundário `#159C83`.
 
 ## Regras de pontuação
 

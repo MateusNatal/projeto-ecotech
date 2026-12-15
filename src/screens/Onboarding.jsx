@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import Logo from '../components/Logo.jsx'
+import Mascot from '../components/Mascot.jsx'
 import { AVATARS } from '../data/avatars.js'
 
 export default function Onboarding({ onDone }) {
@@ -9,8 +10,11 @@ export default function Onboarding({ onDone }) {
 
   return (
     <div className="onboarding">
-      <Logo size={34} />
-      <img className="hero-img" src="./img/mascote-fala.jpg" alt="Mascote EcoTech" />
+      <Logo className="onb-logo" height="auto" />
+      <div className="speech">
+        <Mascot size={120} />
+        <p className="bubble">Não faça descartes incorretos dos seus eletrônicos!</p>
+      </div>
       <h1>Olá! Vamos cuidar do planeta?</h1>
       <p className="muted">Escolha um apelido e um avatar para começar.</p>
 

@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import { defaultProgress, streakPoints, applyResult, loadProgress } from './progress.js'
+import { GAME_IDS } from '../data/medals.js'
 
 const res = (o = {}) => ({ points: 30, correct: 3, wrong: 1, eCorrect: 1, bestStreak: 3, ...o })
 
@@ -32,10 +33,11 @@ describe('applyResult', () => {
     expect(b.progress.medals.filter((m) => m === 'primeiro-passo')).toHaveLength(1)
   })
 
-  it('unlocks mestre after all 5 games', () => {
+  it('unlocks mestre only after every game', () => {
     let p = defaultProgress()
     let last
-    for (const g of ['descarte', 'quiz', 'palavras', 'puzzle', 'separar']) {
+    for (const g of GAME_IDS) {
+      expect(p.medals).not.toContain('mestre')
       last = applyResult(p, g, res({ points: 10 }))
       p = last.progress
     }

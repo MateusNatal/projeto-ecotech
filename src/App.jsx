@@ -13,6 +13,9 @@ import QuizGame from './games/QuizGame.jsx'
 import WordSearchGame from './games/WordSearchGame.jsx'
 import PuzzleGame from './games/PuzzleGame.jsx'
 import SortGame from './games/SortGame.jsx'
+import MemoryGame from './games/MemoryGame.jsx'
+import MythGame from './games/MythGame.jsx'
+import StepsGame from './games/StepsGame.jsx'
 
 const GAME_COMPONENTS = {
   descarte: DiscardGame,
@@ -20,6 +23,9 @@ const GAME_COMPONENTS = {
   palavras: WordSearchGame,
   puzzle: PuzzleGame,
   separar: SortGame,
+  memoria: MemoryGame,
+  mito: MythGame,
+  caminho: StepsGame,
 }
 
 export default function App() {
@@ -72,7 +78,7 @@ export default function App() {
 
   return (
     <div className="app">
-      <TopBar points={progress.points} />
+      <TopBar points={progress.points} showLogo={screen !== 'home'} />
       <main className="screen" key={screen}>{screens[screen]}</main>
       <BottomNav current={screen} onChange={go} />
     </div>
